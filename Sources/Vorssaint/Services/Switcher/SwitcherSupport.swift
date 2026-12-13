@@ -2485,6 +2485,9 @@ enum SwitcherSupport {
     /// their command shortcuts (measured: with Command held both translate
     /// that key to "w").
     static func letterAction(typedCharacter: String?, keyCode: Int64, pinSearchEnabled: Bool) -> SwitcherLetterAction? {
+        //  Disable the feature completely
+        guard keyCode == 0 else { return nil }
+
         guard let letter = latinLetter(in: typedCharacter) else {
             switch keyCode {
             case USKeyPosition.w: return .closeWindow
