@@ -24,11 +24,14 @@ extension FeatureStrings {
     static func settingsPages(_ language: AppLanguage) -> SettingsPageStrings {
         switch language {
         case .enUS: return .enUS
+        case .nl: return .nl
         case .ptBR: return .ptBR
         case .tr: return .tr
         case .ru: return .ru
         case .es: return .es
+        case .ca: return .ca
         case .sk: return .sk
+        case .cs: return .cs
         case .de: return .de
         case .fr: return .fr
         case .it: return .it
@@ -71,6 +74,21 @@ extension SettingsPageStrings {
         switcherLayoutSimple: "Simple list",
         switcherLayoutList: "Vertical list",
         switcherLayoutListCaption: "Windows stacked vertically, one per row."
+    )
+
+    static let nl = SettingsPageStrings(
+        energyDescription: "Houd de Mac wakker, bedien je beeldschermen en bespaar batterij.",
+        monitorDescription: "Wat de menubalk en het paneel over je Mac tonen en wanneer je wordt gewaarschuwd.",
+        mouseDescription: "Geef het wiel, de zijknoppen en het trackpad nieuwe taken.",
+        switcherDescription: "Wissel op jouw manier tussen apps en vensters.",
+        dockTitle: "Dock",
+        dockDescription: "Bekijk appvensters via het Dock-symbool en kies wat een klik erop doet.",
+        switcherLayoutWindows: "Venstervoorvertoningen",
+        switcherLayoutWindowsCaption: "Eén voorvertoning per venster, inclusief geminimaliseerde vensters.",
+        switcherLayoutIcons: "Grote symbolen",
+        switcherLayoutSimple: "Eenvoudige lijst",
+        switcherLayoutList: "Verticale lijst",
+        switcherLayoutListCaption: "Vensters verticaal gestapeld, één per rij."
     )
 
     static let ptBR = SettingsPageStrings(
@@ -133,6 +151,21 @@ extension SettingsPageStrings {
         switcherLayoutListCaption: "Ventanas en lista vertical, una por fila."
     )
 
+    static let ca = SettingsPageStrings(
+        energyDescription: "Mantén el Mac actiu, controla les pantalles i estalvia bateria.",
+        monitorDescription: "Què mostren la barra de menús i el tauler sobre el Mac, i quan t’han d’avisar.",
+        mouseDescription: "Dona noves funcions a la roda, als botons laterals i al trackpad.",
+        switcherDescription: "Canvia entre apps i finestres al teu gust.",
+        dockTitle: "Dock",
+        dockDescription: "Mira les finestres d’una app des de la icona del Dock i tria què passa quan hi fas clic.",
+        switcherLayoutWindows: "Previsualitzacions de finestres",
+        switcherLayoutWindowsCaption: "Una previsualització per finestra, incloses les minimitzades.",
+        switcherLayoutIcons: "Icones grans",
+        switcherLayoutSimple: "Llista simple",
+        switcherLayoutList: "Llista vertical",
+        switcherLayoutListCaption: "Finestres en llista vertical, una per fila."
+    )
+
     static let sk = SettingsPageStrings(
         energyDescription: "Udržujte Mac v bdelom stave, ovládajte svoje displeje a šetrite batériu.",
         monitorDescription: "Čo lišta a panel zobrazujú o vašom Macu a kedy vás upozorniť.",
@@ -146,6 +179,21 @@ extension SettingsPageStrings {
         switcherLayoutSimple: "Jednoduchý zoznam",
         switcherLayoutList: "Zvislý zoznam",
         switcherLayoutListCaption: "Okná v zvislom zozname, jedno na riadok."
+    )
+
+    static let cs = SettingsPageStrings(
+        energyDescription: "Udržujte Mac v bdělém stavu, ovládejte své displeje a šetřete baterii.",
+        monitorDescription: "Co lišta a panel zobrazují o vašem Macu a kdy vás upozornit.",
+        mouseDescription: "Přiřaďte kolečku, bočním tlačítkům a trackpadu nové úlohy.",
+        switcherDescription: "Přepínejte mezi aplikacemi a okny po svém.",
+        dockTitle: "Dock",
+        dockDescription: "Zobrazte okna aplikace z její ikony v Docku a vyberte, co udělá kliknutí na ni.",
+        switcherLayoutWindows: "Náhledy oken",
+        switcherLayoutWindowsCaption: "Jeden náhled na okno, včetně minimalizovaných.",
+        switcherLayoutIcons: "Velké ikony",
+        switcherLayoutSimple: "Jednoduchý seznam",
+        switcherLayoutList: "Svislý seznam",
+        switcherLayoutListCaption: "Okna ve svislém seznamu, jedno na řádek."
     )
 
     static let de = SettingsPageStrings(
